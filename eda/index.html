@@ -46,6 +46,8 @@
     }
     .sk-topics li::before { content: '·'; position: absolute; right: 0; color: var(--border-strong); }
   </style>
+  <script>try{if(sessionStorage.getItem('arlabAuth')!=='1')document.documentElement.classList.add('arlab-gate-locked')}catch(e){}</script>
+  <style>html.arlab-gate-locked{overflow:hidden;background:#FDFCF9}html.arlab-gate-locked body{visibility:hidden}html.arlab-gate-locked #arlab-gate{visibility:visible}</style>
 </head>
 <body>
 
@@ -234,5 +236,6 @@ function onScroll() {
 }
 window.addEventListener('scroll', onScroll, { passive: true });
 </script>
+<script src="../js/gate.js"></script>
 </body>
 </html>

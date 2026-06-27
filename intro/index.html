@@ -147,6 +147,8 @@
     .sources-note{font-family:var(--font-ui);font-size:0.74rem;color:var(--text-light);line-height:1.55;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--border);}
     @media(max-width:880px){.wrap{flex-direction:column-reverse;gap:20px;padding:calc(var(--nav-h) + 20px) 18px 60px;}.sidebar{width:100%;}.sidebar-inner{position:static;}.toc{display:flex;flex-wrap:wrap;gap:4px 16px;border:none;padding:0;}.toc a::after{display:none;}.nav-links{display:none;}.sec-head h1{font-size:1.85rem;}.adv-grid,.inference-grid{grid-template-columns:1fr;}.source-row{flex-wrap:wrap;}.source-actions{width:100%;}.source-btn{flex:1;text-align:center;}}
   </style>
+  <script>try{if(sessionStorage.getItem('arlabAuth')!=='1')document.documentElement.classList.add('arlab-gate-locked')}catch(e){}</script>
+  <style>html.arlab-gate-locked{overflow:hidden;background:#FDFCF9}html.arlab-gate-locked body{visibility:hidden}html.arlab-gate-locked #arlab-gate{visibility:visible}</style>
 </head>
 <body>
 <nav class="site-nav">
@@ -190,55 +192,6 @@
       <h1>פסיכופיזיולוגיה<br>רקע, היסטוריה ועולם המחקר</h1>
       <p class="sec-intro">הגוף לא שותק כשהנפש עובדת. פסיכופיזיולוגיה היא התחום שמקשיב לו — מאיפה הוא בא, למה הוא קיים, ואיך הוא רלוונטי לחקר רגש, ויחסים וסכמה תרפיה.</p>
     </header>
-
-    <!-- SOURCE DOWNLOADS -->
-    <div class="sources-block">
-      <div class="sources-hd">
-        <span class="ico">📚</span>
-        <h3>סקירות הספרות שעליהן מבוסס הסקשן</h3>
-      </div>
-      <p class="sources-sub">התוכן בעמוד זה סונתז משלוש סקירות ספרות עצמאיות שהופקו בכלי AI שונים (Claude, GPT, Gemini) ואומתו מול מאגרים אקדמיים. הקבצים זמינים לעיון והורדה כמסמכי Word.</p>
-      <div class="sources-list">
-
-        <div class="source-row">
-          <span class="source-icon">📄</span>
-          <div class="source-meta">
-            <div class="source-name">סקירת ספרות — Claude <span class="source-lang">עברית</span></div>
-            <div class="source-desc">סינתזה מסונתזת עם דגש על מבנה פדגוגי, זהירות אפיסטמית והמלצות אינטגרציה</div>
-          </div>
-          <div class="source-actions">
-            <a href="downloads/literature-review-claude.docx" class="source-btn view" target="_blank" rel="noopener">עיון</a>
-            <a href="downloads/literature-review-claude.docx" class="source-btn dl" download>הורדה</a>
-          </div>
-        </div>
-
-        <div class="source-row">
-          <span class="source-icon">📄</span>
-          <div class="source-meta">
-            <div class="source-name">סקירת ספרות — GPT <span class="source-lang">English</span></div>
-            <div class="source-desc">רקע היסטורי ומושגי, עם דגש על נרטיב התפתחות התחום ובעיית ההיסק</div>
-          </div>
-          <div class="source-actions">
-            <a href="downloads/literature-review-gpt.docx" class="source-btn view" target="_blank" rel="noopener">עיון</a>
-            <a href="downloads/literature-review-gpt.docx" class="source-btn dl" download>הורדה</a>
-          </div>
-        </div>
-
-        <div class="source-row">
-          <span class="source-icon">📄</span>
-          <div class="source-meta">
-            <div class="source-name">סקירת ספרות — Gemini <span class="source-lang">English</span></div>
-            <div class="source-desc">מדריך היסטורי קליני, עם פירוט על שיטות מדידה, סטנדרטיזציה ופרופילי מודים</div>
-          </div>
-          <div class="source-actions">
-            <a href="downloads/literature-review-gemini.docx" class="source-btn view" target="_blank" rel="noopener">עיון</a>
-            <a href="downloads/literature-review-gemini.docx" class="source-btn dl" download>הורדה</a>
-          </div>
-        </div>
-
-      </div>
-      <p class="sources-note">הערה: סקירות אלו הן חומר מקור גולמי — תשתית מחקרית שממנה נשאב התוכן המוגמר. הן עשויות להכיל חפיפות, סימוני עבודה והערות פנימיות. הטקסט בעמוד הוא הגרסה המסונתזת והערוכה.</p>
-    </div>
 
     <!-- 1.1 -->
     <section class="cs" id="what-is">
@@ -482,6 +435,55 @@
       </ul>
     </section>
 
+    <!-- SOURCE DOWNLOADS -->
+    <div class="sources-block">
+      <div class="sources-hd">
+        <span class="ico">📚</span>
+        <h3>סקירות הספרות שעליהן מבוסס הסקשן</h3>
+      </div>
+      <p class="sources-sub">התוכן בעמוד זה סונתז משלוש סקירות ספרות עצמאיות שהופקו בכלי AI שונים (Claude, GPT, Gemini) ואומתו מול מאגרים אקדמיים. הקבצים זמינים לעיון והורדה כמסמכי Word.</p>
+      <div class="sources-list">
+
+        <div class="source-row">
+          <span class="source-icon">📄</span>
+          <div class="source-meta">
+            <div class="source-name">סקירת ספרות — Claude <span class="source-lang">עברית</span></div>
+            <div class="source-desc">סינתזה מסונתזת עם דגש על מבנה פדגוגי, זהירות אפיסטמית והמלצות אינטגרציה</div>
+          </div>
+          <div class="source-actions">
+            <a href="downloads/literature-review-claude.docx" class="source-btn view" target="_blank" rel="noopener">עיון</a>
+            <a href="downloads/literature-review-claude.docx" class="source-btn dl" download>הורדה</a>
+          </div>
+        </div>
+
+        <div class="source-row">
+          <span class="source-icon">📄</span>
+          <div class="source-meta">
+            <div class="source-name">סקירת ספרות — GPT <span class="source-lang">English</span></div>
+            <div class="source-desc">רקע היסטורי ומושגי, עם דגש על נרטיב התפתחות התחום ובעיית ההיסק</div>
+          </div>
+          <div class="source-actions">
+            <a href="downloads/literature-review-gpt.docx" class="source-btn view" target="_blank" rel="noopener">עיון</a>
+            <a href="downloads/literature-review-gpt.docx" class="source-btn dl" download>הורדה</a>
+          </div>
+        </div>
+
+        <div class="source-row">
+          <span class="source-icon">📄</span>
+          <div class="source-meta">
+            <div class="source-name">סקירת ספרות — Gemini <span class="source-lang">English</span></div>
+            <div class="source-desc">מדריך היסטורי קליני, עם פירוט על שיטות מדידה, סטנדרטיזציה ופרופילי מודים</div>
+          </div>
+          <div class="source-actions">
+            <a href="downloads/literature-review-gemini.docx" class="source-btn view" target="_blank" rel="noopener">עיון</a>
+            <a href="downloads/literature-review-gemini.docx" class="source-btn dl" download>הורדה</a>
+          </div>
+        </div>
+
+      </div>
+      <p class="sources-note">הערה: סקירות אלו הן חומר מקור גולמי — תשתית מחקרית שממנה נשאב התוכן המוגמר. הן עשויות להכיל חפיפות, סימוני עבודה והערות פנימיות. הטקסט בעמוד הוא הגרסה המסונתזת והערוכה.</p>
+    </div>
+
     <a href="../measures/" class="next-sec">
       <div>
         <div class="next-lbl">Section הבא</div>
@@ -603,5 +605,6 @@ function onScroll(){
 }
 document.addEventListener('DOMContentLoaded',()=>{buildTL();window.addEventListener('scroll',onScroll,{passive:true});onScroll();});
 </script>
+<script src="../js/gate.js"></script>
 </body>
 </html>

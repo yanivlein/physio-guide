@@ -81,6 +81,8 @@
       .hero h1 { font-size: 2.2rem; }
     }
   </style>
+  <script>try{if(sessionStorage.getItem('arlabAuth')!=='1')document.documentElement.classList.add('arlab-gate-locked')}catch(e){}</script>
+  <style>html.arlab-gate-locked{overflow:hidden;background:#FDFCF9}html.arlab-gate-locked body{visibility:hidden}html.arlab-gate-locked #arlab-gate{visibility:visible}</style>
 </head>
 <body>
 <nav>
@@ -153,5 +155,6 @@
   </div>
 </div>
 
+<script src="js/gate.js"></script>
 </body>
 </html>
